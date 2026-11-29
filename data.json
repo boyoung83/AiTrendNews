@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-11-29",
+    "source": "PyTorch KR",
+    "title": "Nari Labs, 에이전트 세션으로 보정한 3비트 이하 양자화 NariQ 공개: Qwen3.8-27B를 10GB로 (feat. llama.cpp)",
+    "url": "https://discuss.pytorch.kr/t/nari-labs-3-nariq-qwen3-8-27b-10gb-feat-llama-cpp/12652",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "local-llm",
+      "qwen",
+      "quantization"
+    ],
+    "score": 0.6
+  },
+  {
+    "date": "2026-11-29",
+    "source": "PyTorch KR",
+    "title": "Z.ai, 750B 모델의 가운데 28개 층을 두 번 돌리는 루프 트랜스포머 GLM-5.4 출시 (Coding Plan 사용자에게 먼저 제공)",
+    "url": "https://discuss.pytorch.kr/t/z-ai-750b-28-glm-5-4-coding-plan/12632",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "coding-agent",
+      "product-launch",
+      "moe"
+    ],
+    "score": 0.44
+  },
+  {
     "date": "2026-11-28",
     "source": "PyTorch KR",
     "title": "Inkworks: 기계의 작동 주기를 한 단계씩 멈춰 보는 3D 도면 페이지를 만드는 에이전트 스킬",
@@ -788,33 +816,5 @@
       "coding-agent"
     ],
     "score": 0.58
-  },
-  {
-    "date": "2026-10-30",
-    "source": "PyTorch KR",
-    "title": "tstack: 코딩 에이전트가 변경 증명부터 리뷰 봇 대응, PR 병합까지 맡게 하는 스킬 9종 (feat. Theo Browne)",
-    "url": "https://discuss.pytorch.kr/t/tstack-pr-9-feat-theo-browne/12342",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "codex",
-      "agent-skills"
-    ],
-    "score": 0.64
-  },
-  {
-    "date": "2026-10-30",
-    "source": "PyTorch KR",
-    "title": "Liquid AI, 텍스트, 비전, 오디오, 옴니, 결정 모델을 처리하는 2B 규모의 LFM3 모델 6종 공개",
-    "url": "https://discuss.pytorch.kr/t/liquid-ai-2b-lfm3-6/12338",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "multimodal",
-      "on-device"
-    ],
-    "score": 0.57
   }
 ]
