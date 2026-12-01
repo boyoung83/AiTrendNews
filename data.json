@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-02",
+    "source": "PyTorch KR",
+    "title": "Granite Docling V2: 페이지 한 장을 표, 수식, 읽기 순서까지 한 번에 구조화하는 문서 변환 모델 (500M / 2B)",
+    "url": "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "opensource",
+      "hugging-face",
+      "ocr",
+      "vlm"
+    ],
+    "score": 0.49
+  },
+  {
+    "date": "2026-12-02",
+    "source": "PyTorch KR",
+    "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
+    "url": "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "paper",
+      "ai-ml-papers-of-the-week",
+      "recursive-self-improvement",
+      "beyond-moral-performance"
+    ],
+    "score": 0.47
+  },
+  {
     "date": "2026-11-30",
     "source": "PyTorch KR",
     "title": "2048비트 RSA 키 두 개가 GCD 한 번에 열립니다: 브라우저에서 RSA 공개키의 구조적 결함을 찾는 공개 도구",
@@ -783,33 +811,5 @@
       "trading-agents"
     ],
     "score": 0.54
-  },
-  {
-    "date": "2026-11-01",
-    "source": "PyTorch KR",
-    "title": "Step Code: StepFun이 Pi 코딩 에이전트에 서브에이전트와 웹 페이지 배포를 더한 터미널 코딩 에이전트",
-    "url": "https://discuss.pytorch.kr/t/step-code-stepfun-pi/12287",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "coding-agent",
-      "mcp",
-      "multi-agent",
-      "stepfun"
-    ],
-    "score": 0.5
-  },
-  {
-    "date": "2026-11-01",
-    "source": "PyTorch KR",
-    "title": "Memento: 성공과 실패 사례를 별도 공간에 저장하는 방식으로, LLM 파인튜닝 없이 성능을 높이는 딥 리서치 에이전트",
-    "url": "https://discuss.pytorch.kr/t/memento-llm/12309",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "mcp",
-      "llm-agent",
-      "agent-memory",
-      "deep-research"
-    ],
-    "score": 0.46
   }
 ]
