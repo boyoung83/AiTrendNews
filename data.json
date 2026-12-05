@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-05",
+    "source": "PyTorch KR",
+    "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
+    "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "agent",
+      "opensource",
+      "benchmark",
+      "nvidia"
+    ],
+    "score": 0.66
+  },
+  {
+    "date": "2026-12-05",
+    "source": "PyTorch KR",
+    "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+    "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "agent",
+      "moe",
+      "minimax"
+    ],
+    "score": 0.58
+  },
+  {
     "date": "2026-12-04",
     "source": "PyTorch KR",
     "title": "Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트",
@@ -780,33 +808,5 @@
       "webgl"
     ],
     "score": 0.6
-  },
-  {
-    "date": "2026-11-04",
-    "source": "PyTorch KR",
-    "title": "Auto Ontology: DB 메타데이터로 온톨로지를 생성해 AI 에이전트의 SQL을 검증하는 NVIDIA의 시맨틱 레이어 프레임워크",
-    "url": "https://discuss.pytorch.kr/t/auto-ontology-db-ai-sql-nvidia/12402",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "ai-agent",
-      "mcp",
-      "nvidia",
-      "text-to-sql"
-    ],
-    "score": 0.7
-  },
-  {
-    "date": "2026-11-04",
-    "source": "PyTorch KR",
-    "title": "AI 현황 보고서(State of AI) 2026: 프런티어 모델의 3강 구도, 에이전트 보안 사고, AGI 2027 예측 등 [영문/PDF/244p]",
-    "url": "https://discuss.pytorch.kr/t/ai-state-of-ai-2026-3-agi-2027-pdf-244p/12366",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "ai-safety",
-      "report"
-    ],
-    "score": 0.55
   }
 ]
