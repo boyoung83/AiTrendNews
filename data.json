@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-06",
+    "source": "PyTorch KR",
+    "title": "Lean으로 검증한 증명은 무엇을 보장할까: alphaXiv가 공개한 Lean 가이드와 4단계 재검증",
+    "url": "https://discuss.pytorch.kr/t/lean-alphaxiv-lean-4/12735",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "guide",
+      "formal-verification",
+      "lean",
+      "theorem-proving"
+    ],
+    "score": 0.55
+  },
+  {
+    "date": "2026-12-06",
+    "source": "PyTorch KR",
+    "title": "SGLang v1.0.0 공개: 이전 버전들의 기능을 정리하고 호환성 규칙 등을 정리",
+    "url": "https://discuss.pytorch.kr/t/sglang-v1-0-0/12747",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "rust",
+      "release",
+      "inference",
+      "sglang"
+    ],
+    "score": 0.54
+  },
+  {
     "date": "2026-12-05",
     "source": "PyTorch KR",
     "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
@@ -780,33 +808,5 @@
       "speculative-decoding"
     ],
     "score": 0.46
-  },
-  {
-    "date": "2026-11-05",
-    "source": "PyTorch KR",
-    "title": "Google, Antigravity용 Cheminformatics Skills 출시: 크리조티닙 사례로 본 에이전트 신약 설계 (feat. RDKit, ChEMBL)",
-    "url": "https://discuss.pytorch.kr/t/google-antigravity-cheminformatics-skills-feat-rdkit-chembl/12413",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent-skills",
-      "google-deepmind",
-      "ai-for-science",
-      "google-antigravity"
-    ],
-    "score": 0.62
-  },
-  {
-    "date": "2026-11-05",
-    "source": "PyTorch KR",
-    "title": "Anatomy: 상자와 화살표 대신 움직이는 기계 그림으로 기술 개념을 설명하는 에이전트 스킬",
-    "url": "https://discuss.pytorch.kr/t/anatomy/12412",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "claude-code",
-      "agent-skills",
-      "visualization",
-      "webgl"
-    ],
-    "score": 0.6
   }
 ]
