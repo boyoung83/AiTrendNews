@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-07",
+    "source": "PyTorch KR",
+    "title": "Awesome OSINT Arsenal: OSINT와 보안 도구 753개 목록에 root 일괄 설치 스크립트를 더한 저장소",
+    "url": "https://discuss.pytorch.kr/t/awesome-osint-arsenal-osint-753-root/12729",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "cybersecurity",
+      "osint",
+      "reconnaissance",
+      "security-tools"
+    ],
+    "score": 0.62
+  },
+  {
+    "date": "2026-12-07",
+    "source": "PyTorch KR",
+    "title": "Scenario Agent Skills: 에이전트가 게임 에셋을 만들고 Blender, Unity도 다루게 하는 스킬 185개",
+    "url": "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "mcp",
+      "agent-skills",
+      "generative-ai"
+    ],
+    "score": 0.61
+  },
+  {
     "date": "2026-12-06",
     "source": "PyTorch KR",
     "title": "Lean으로 검증한 증명은 무엇을 보장할까: alphaXiv가 공개한 Lean 가이드와 4단계 재검증",
@@ -780,33 +808,5 @@
       "moe"
     ],
     "score": 0.4
-  },
-  {
-    "date": "2026-11-06",
-    "source": "PyTorch KR",
-    "title": "OpenAI, 사람의 일상 과제를 대신 처리하는 능력을 재기 위한 LifeVal 벤치마크 및 최신 GPT 모델들의 측정 결과 공개",
-    "url": "https://discuss.pytorch.kr/t/openai-lifeval-gpt/12392",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent",
-      "openai",
-      "benchmark",
-      "evaluation"
-    ],
-    "score": 0.47
-  },
-  {
-    "date": "2026-11-06",
-    "source": "PyTorch KR",
-    "title": "TensorRT Edge-LLM으로 DGX Spark에서 Nemotron 3.5 Lightning 실행하기 (DSpark로 생성 속도 최대 1.7배)",
-    "url": "https://discuss.pytorch.kr/t/tensorrt-edge-llm-dgx-spark-nemotron-3-5-lightning-dspark-1-7/12401",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "nvidia",
-      "on-device",
-      "guide",
-      "speculative-decoding"
-    ],
-    "score": 0.46
   }
 ]
