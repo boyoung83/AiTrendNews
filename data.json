@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-08",
+    "source": "PyTorch KR",
+    "title": "migrate-to-rust: Google이 공개한 레거시 C++, Python 코드를 unsafe 없는 Rust로 옮기는 에이전트 스킬",
+    "url": "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "google",
+      "rust",
+      "agent-skills"
+    ],
+    "score": 0.63
+  },
+  {
+    "date": "2026-12-08",
+    "source": "PyTorch KR",
+    "title": "Qwen4-35B-A3B 공개: 활성 시 3B 규모, 최대 1M 컨텍스트에 GPU 1장 서빙 레시피를 갖춘 첫 Qwen4 가중치 공개 모델 (feat. SGLang, vLLM)",
+    "url": "https://discuss.pytorch.kr/t/qwen4-35b-a3b-3b-1m-gpu-1-qwen4-feat-sglang-vllm/12752",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "local-llm",
+      "open-weights",
+      "vllm"
+    ],
+    "score": 0.63
+  },
+  {
     "date": "2026-12-07",
     "source": "PyTorch KR",
     "title": "Awesome OSINT Arsenal: OSINT와 보안 도구 753개 목록에 root 일괄 설치 스크립트를 더한 저장소",
@@ -780,33 +808,5 @@
       "ai-safety"
     ],
     "score": 0.35
-  },
-  {
-    "date": "2026-11-07",
-    "source": "PyTorch KR",
-    "title": "OpenAI, 승인된 보안 조직 전용 GPT-6 Cyber 출시: 범위 밖 공격 0.07%, Linux 익스플로잇 948건",
-    "url": "https://discuss.pytorch.kr/t/openai-gpt-6-cyber-0-07-linux-948/12434",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "openai",
-      "product-launch"
-    ],
-    "score": 0.45
-  },
-  {
-    "date": "2026-11-07",
-    "source": "PyTorch KR",
-    "title": "Thinking Machines Lab, 활성 17B의 2세대 모델 Inkling 2 Small을 Tinker에 먼저 출시 (가중치는 다음 주 공개 예정)",
-    "url": "https://discuss.pytorch.kr/t/thinking-machines-lab-17b-2-inkling-2-small-tinker/12438",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "multimodal",
-      "open-weights",
-      "moe"
-    ],
-    "score": 0.4
   }
 ]
