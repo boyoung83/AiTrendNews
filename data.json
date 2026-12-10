@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-10",
+    "source": "PyTorch KR",
+    "title": "AITHOR Foundry: AI 에이전트 코드를 실행하지 않고 검사하고 승인한 변경만 내보내는 오픈소스 배포 관문",
+    "url": "https://discuss.pytorch.kr/t/aithor-foundry-ai/12797",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "opensource",
+      "ai-agent",
+      "security",
+      "langgraph"
+    ],
+    "score": 0.6
+  },
+  {
+    "date": "2026-12-10",
+    "source": "PyTorch KR",
+    "title": "Boring Marketing Skills: 지역 사업체의 구글 리뷰와 광고 효과까지 점검하는 AI 에이전트 스킬 32개",
+    "url": "https://discuss.pytorch.kr/t/boring-marketing-skills-ai-32/12780",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "codex",
+      "agent-skills",
+      "marketing"
+    ],
+    "score": 0.6
+  },
+  {
     "date": "2026-12-09",
     "source": "PyTorch KR",
     "title": "TaskView: AI 에이전트가 MCP로 작업을 만들고 갱신하는 자체 호스팅 프로젝트 관리 도구",
@@ -785,28 +813,5 @@
       "claude"
     ],
     "score": 0.34
-  },
-  {
-    "date": "2026-11-09",
-    "source": "PyTorch KR",
-    "title": "모델 학습도 이제 코딩 에이전트에게: Claude Code에 맡겼더니 20분 만에 계약서 검토 모델이 배포됐습니다 (정확도 69.5→87.8%, 오픈소스 Overmind)",
-    "url": "https://discuss.pytorch.kr/t/claude-code-20-69-5-87-8-overmind/12451",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [],
-    "score": 0.52
-  },
-  {
-    "date": "2026-11-09",
-    "source": "PyTorch KR",
-    "title": "Mistral Large 4 가중치 공개: 토큰을 절반 가량 적게 쓰면서 GLM-5.3과 비슷한 코딩 성능을 기록한 1T 규모의 MoE 모델",
-    "url": "https://discuss.pytorch.kr/t/mistral-large-4-glm-5-3-1t-moe/12386",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "coding-agent",
-      "product-launch",
-      "open-weights"
-    ],
-    "score": 0.3
   }
 ]
