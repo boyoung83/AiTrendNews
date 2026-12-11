@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-12",
+    "source": "PyTorch KR",
+    "title": "MFlashKV: GPU가 원격 SSD에서 KV 캐시를 직접 읽어 오는 MiniMax M4 서빙 기법 (단, 코드 공개는 I/O 계층뿐)",
+    "url": "https://discuss.pytorch.kr/t/mflashkv-gpu-ssd-kv-minimax-m4-i-o/12774",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm-inference",
+      "kv-cache",
+      "minimax",
+      "sparse-attention"
+    ],
+    "score": 0.7
+  },
+  {
+    "date": "2026-12-12",
+    "source": "PyTorch KR",
+    "title": "Open PDF Studio: 내장 MCP 서버로 AI 어시스턴트가 도면을 측정하고 표시하는 오픈소스 PDF 편집기",
+    "url": "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "mcp",
+      "rust",
+      "pdf",
+      "ai-assistant"
+    ],
+    "score": 0.63
+  },
+  {
     "date": "2026-12-10",
     "source": "PyTorch KR",
     "title": "AITHOR Foundry: AI 에이전트 코드를 실행하지 않고 검사하고 승인한 변경만 내보내는 오픈소스 배포 관문",
@@ -785,33 +813,5 @@
     "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
     "tags": [],
     "score": 0.28
-  },
-  {
-    "date": "2026-11-10",
-    "source": "PyTorch KR",
-    "title": "ToyBlocks: AllenAI가 공개한, 블록 조작으로 로봇 학습의 실패 원인을 분석하는 공개 실험 환경",
-    "url": "https://discuss.pytorch.kr/t/toyblocks-allenai/12448",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "opensource",
-      "robotics",
-      "world-model",
-      "vla"
-    ],
-    "score": 0.4
-  },
-  {
-    "date": "2026-11-10",
-    "source": "PyTorch KR",
-    "title": "에이전트 메모리, 많이 저장하기보다 검증하고 다시 정리하기 (feat. Anthropic)",
-    "url": "https://discuss.pytorch.kr/t/feat-anthropic/12449",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent",
-      "anthropic",
-      "benchmark",
-      "claude"
-    ],
-    "score": 0.34
   }
 ]
