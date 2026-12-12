@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-13",
+    "source": "PyTorch KR",
+    "title": "OpenResearch: Claude Code와 Codex가 논문 조사부터 GPU 실험까지 이어가게 하는 로컬 연구 하네스",
+    "url": "https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "autoresearch",
+      "research-agent"
+    ],
+    "score": 0.6
+  },
+  {
+    "date": "2026-12-13",
+    "source": "PyTorch KR",
+    "title": "OpenAI가 공유한 .NET 취약점 NemesIIS 대응 사례: Codex로 Exchange, SharePoint 위험 확인",
+    "url": "https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "openai",
+      "codex",
+      "microsoft",
+      "security"
+    ],
+    "score": 0.54
+  },
+  {
     "date": "2026-12-12",
     "source": "PyTorch KR",
     "title": "MFlashKV: GPU가 원격 SSD에서 KV 캐시를 직접 읽어 오는 MiniMax M4 서빙 기법 (단, 코드 공개는 I/O 계층뿐)",
@@ -795,23 +823,5 @@
       "self-improvement"
     ],
     "score": 0.53
-  },
-  {
-    "date": "2026-11-11",
-    "source": "PyTorch KR",
-    "title": "[실험] 비싼 모델이 앞부분만 하고 로컬 4B 모델에 넘기면? 재무 분석 에이전트로 해 본 AgentBaton 축소 재현 (비공식)",
-    "url": "https://discuss.pytorch.kr/t/4b-agentbaton/12464",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [],
-    "score": 0.35
-  },
-  {
-    "date": "2026-11-11",
-    "source": "PyTorch KR",
-    "title": "PyMuPDF Office: PDF·오피스·한글(HWP) 문서를 하나로 처리하는 Python 라이브러리 (구 PyMuPDF Pro)",
-    "url": "https://discuss.pytorch.kr/t/pymupdf-office-pdf-hwp-python-pymupdf-pro/12453",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [],
-    "score": 0.28
   }
 ]
