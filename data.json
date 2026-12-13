@@ -2,6 +2,34 @@
   {
     "date": "2026-12-13",
     "source": "PyTorch KR",
+    "title": "Anthropic, 선제적 업무 에이전트 Claude Duet 정식 출시: 대기자 명단 없이 한국 등 153개국에 제공 (단, 유료 요금제)",
+    "url": "https://discuss.pytorch.kr/t/anthropic-claude-duet-153/12817",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "agent",
+      "anthropic",
+      "claude"
+    ],
+    "score": 0.52
+  },
+  {
+    "date": "2026-12-13",
+    "source": "PyTorch KR",
+    "title": "Anneal: Google이 공개한, unsafe Rust 코드의 정확성을 Lean 4 증명으로 검증하는 도구",
+    "url": "https://discuss.pytorch.kr/t/anneal-google-unsafe-rust-lean-4/12789",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "google",
+      "rust",
+      "formal-verification"
+    ],
+    "score": 0.51
+  },
+  {
+    "date": "2026-12-13",
+    "source": "PyTorch KR",
     "title": "OpenResearch: Claude Code와 Codex가 논문 조사부터 GPU 실험까지 이어가게 하는 로컬 연구 하네스",
     "url": "https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777",
     "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
@@ -795,33 +823,5 @@
       "small-language-model"
     ],
     "score": 0.56
-  },
-  {
-    "date": "2026-11-12",
-    "source": "PyTorch KR",
-    "title": "Solo to Team: 여러 AI 에이전트에게 맡긴 작업을 회수하고 증거로 검증하는 협업 스킬 4종",
-    "url": "https://discuss.pytorch.kr/t/solo-to-team-ai-4/12487",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "multi-agent",
-      "codex",
-      "agent-skills",
-      "cursor"
-    ],
-    "score": 0.6
-  },
-  {
-    "date": "2026-11-12",
-    "source": "PyTorch KR",
-    "title": "InfraRSI: LLM 분산 학습의 설정과 코드를 함께 최적화하고 검증하는 에이전트 하네스",
-    "url": "https://discuss.pytorch.kr/t/infrarsi-llm/12473",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "paper",
-      "agent",
-      "self-improvement"
-    ],
-    "score": 0.53
   }
 ]
