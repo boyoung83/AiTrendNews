@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-14",
+    "source": "PyTorch KR",
+    "title": "Gavel-1: Grafana Labs가 공개한, AI 에이전트가 요청을 완수했는지 판정하는 결정 모델 (단, 27B는 클라우드 전용)",
+    "url": "https://discuss.pytorch.kr/t/gavel-1-grafana-labs-ai-27b/12833",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "ai-agent",
+      "lora",
+      "observability",
+      "evaluation"
+    ],
+    "score": 0.5
+  },
+  {
+    "date": "2026-12-14",
+    "source": "PyTorch KR",
+    "title": "GitSeed: 코딩 에이전트가 Git 푸시 권한 없이 PR을 만드는 자체 호스팅 컨트롤 플레인 프로젝트",
+    "url": "https://discuss.pytorch.kr/t/gitseed-git-pr/12783",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "self-hosted",
+      "prompt-injection"
+    ],
+    "score": 0.49
+  },
+  {
     "date": "2026-12-13",
     "source": "PyTorch KR",
     "title": "Anthropic, 선제적 업무 에이전트 Claude Duet 정식 출시: 대기자 명단 없이 한국 등 153개국에 제공 (단, 유료 요금제)",
@@ -795,33 +823,5 @@
       "benchmark"
     ],
     "score": 0.54
-  },
-  {
-    "date": "2026-11-13",
-    "source": "PyTorch KR",
-    "title": "Google, 에이전트가 텍스트 대신 네이티브 화면으로 답하게 하는 생성형 UI 프로토콜 A2UI 1.0 공개 (feat. MCP Apps)",
-    "url": "https://discuss.pytorch.kr/t/google-ui-a2ui-1-0-feat-mcp-apps/12496",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent",
-      "google",
-      "mcp",
-      "release"
-    ],
-    "score": 0.73
-  },
-  {
-    "date": "2026-11-13",
-    "source": "PyTorch KR",
-    "title": "BotPsy: 2B 모델보다 도구 사용 성능이 뛰어난, Qwen3.5-0.8B 기반 On-Device Agent 모델",
-    "url": "https://discuss.pytorch.kr/t/botpsy-2b-qwen3-5-0-8b-on-device-agent/12486",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent",
-      "on-device",
-      "qwen",
-      "small-language-model"
-    ],
-    "score": 0.56
   }
 ]
