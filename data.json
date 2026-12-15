@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-16",
+    "source": "PyTorch KR",
+    "title": "Pixel Agents: 여러 Claude Code 에이전트의 작업 상태를 픽셀 아트 사무실로 한눈에 보여주는 도구",
+    "url": "https://discuss.pytorch.kr/t/pixel-agents-claude-code/12855",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "developer-tools",
+      "vscode-extension"
+    ],
+    "score": 0.7
+  },
+  {
+    "date": "2026-12-16",
+    "source": "PyTorch KR",
+    "title": "P-Accept: 내가 작성한 논문 초안을 전년도 채택 논문 10편과 블라인드로 비교하여 학회 채택 확률을 추정하는 도구",
+    "url": "https://discuss.pytorch.kr/t/p-accept-10/12854",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm-evaluation",
+      "agent-skill",
+      "calibration",
+      "iclr"
+    ],
+    "score": 0.64
+  },
+  {
     "date": "2026-12-14",
     "source": "PyTorch KR",
     "title": "Gavel-1: Grafana Labs가 공개한, AI 에이전트가 요청을 완수했는지 판정하는 결정 모델 (단, 27B는 클라우드 전용)",
@@ -795,33 +823,5 @@
       "inference"
     ],
     "score": 0.44
-  },
-  {
-    "date": "2026-11-14",
-    "source": "PyTorch KR",
-    "title": "[오픈소스] HWP까지 읽는 문서 → Markdown 변환기 OpenDocKit을 만들었습니다 (LangChain, LlamaIndex, MCP 지원)",
-    "url": "https://discuss.pytorch.kr/t/hwp-markdown-opendockit-langchain-llamaindex-mcp/12505",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "opensource",
-      "rag",
-      "mcp",
-      "python"
-    ],
-    "score": 0.63
-  },
-  {
-    "date": "2026-11-14",
-    "source": "PyTorch KR",
-    "title": "Anthropic, Claude Fable 5.2와 Mythos 5.2 출시: 가격 인하와 최대 30% 빠른 출력 (feat. Opus 5.5)",
-    "url": "https://discuss.pytorch.kr/t/anthropic-claude-fable-5-2-mythos-5-2-30-feat-opus-5-5/12478",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "anthropic",
-      "benchmark"
-    ],
-    "score": 0.54
   }
 ]
