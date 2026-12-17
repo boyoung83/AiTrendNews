@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-17",
+    "source": "PyTorch KR",
+    "title": "프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재",
+    "url": "https://discuss.pytorch.kr/t/llm/12878",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "agent-skills",
+      "prompt-engineering",
+      "llama-cpp"
+    ],
+    "score": 0.71
+  },
+  {
+    "date": "2026-12-17",
+    "source": "PyTorch KR",
+    "title": "LLM 추론 엔진 밑바닥부터 만들기 (Building an LLM Inference Engine from Scratch)",
+    "url": "https://discuss.pytorch.kr/t/llm-building-an-llm-inference-engine-from-scratch/12790",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "pytorch",
+      "vllm",
+      "llm-inference",
+      "tutorial"
+    ],
+    "score": 0.64
+  },
+  {
     "date": "2026-12-16",
     "source": "PyTorch KR",
     "title": "Google, 한국 포함 4개국에 Gemini 에이전트 무료 출시: 하나의 대화에서 백그라운드 작업과 선제 알림 (단, 한국은 전화와 결제 제외)",
@@ -795,33 +823,5 @@
       "three-js"
     ],
     "score": 0.43
-  },
-  {
-    "date": "2026-11-16",
-    "source": "PyTorch KR",
-    "title": "AlphaGenome 2 출시: 세포 유형별 변이 효과 예측으로 단일세포 eQTL 재현율 약 2배 (feat. Google DeepMind)",
-    "url": "https://discuss.pytorch.kr/t/alphagenome-2-eqtl-2-feat-google-deepmind/12491",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "google",
-      "release",
-      "google-deepmind",
-      "ai-for-science"
-    ],
-    "score": 0.42
-  },
-  {
-    "date": "2026-11-16",
-    "source": "PyTorch KR",
-    "title": "XYBench: AllenAI가 공개한, 사용자가 잘못 짚은 질문에서 LLM이 진짜 목표를 찾는지 확인하는 벤치마크",
-    "url": "https://discuss.pytorch.kr/t/xybench-allenai-llm/12507",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "benchmark",
-      "evaluation",
-      "emnlp"
-    ],
-    "score": 0.39
   }
 ]
