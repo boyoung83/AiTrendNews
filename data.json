@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-18",
+    "source": "PyTorch KR",
+    "title": "OpenAI, 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT Skydive 출시 (Pro, Business 요금제 한정)",
+    "url": "https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "agent",
+      "openai",
+      "chatgpt",
+      "product-launch"
+    ],
+    "score": 0.52
+  },
+  {
+    "date": "2026-12-18",
+    "source": "PyTorch KR",
+    "title": "agx: 로그인한 Gemini 웹 세션을 Antigravity, Claude Code의 모델로 연결하는 비공식 브리지",
+    "url": "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "mcp",
+      "gemini"
+    ],
+    "score": 0.45
+  },
+  {
     "date": "2026-12-17",
     "source": "PyTorch KR",
     "title": "프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재",
@@ -795,33 +823,5 @@
       "codex"
     ],
     "score": 0.57
-  },
-  {
-    "date": "2026-11-17",
-    "source": "PyTorch KR",
-    "title": "OpenAI, 에이전트가 실제 카드번호 없이 결제하는 ChatGPT Wallet 출시: 구매마다 생체 인증 (미국, Pro 요금제 한정)",
-    "url": "https://discuss.pytorch.kr/t/openai-chatgpt-wallet-pro/12538",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent",
-      "openai",
-      "chatgpt",
-      "product-launch"
-    ],
-    "score": 0.51
-  },
-  {
-    "date": "2026-11-17",
-    "source": "PyTorch KR",
-    "title": "Saltline: Claude Fable 5.2가 지시 한 번으로 만든 HTML 파일 하나짜리 브라우저 FPS 게임",
-    "url": "https://discuss.pytorch.kr/t/saltline-claude-fable-5-2-html-fps/12512",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "anthropic",
-      "coding-agent",
-      "webgl",
-      "three-js"
-    ],
-    "score": 0.43
   }
 ]
