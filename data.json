@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-19",
+    "source": "PyTorch KR",
+    "title": "unslop-anything: 모바일 앱과 웹에서 AI가 만든 티와 사용성 문제를 찾아 고치는 코딩 에이전트 스킬",
+    "url": "https://discuss.pytorch.kr/t/unslop-anything-ai/12856",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "agent-skills",
+      "accessibility",
+      "mobile-app"
+    ],
+    "score": 0.64
+  },
+  {
+    "date": "2026-12-19",
+    "source": "PyTorch KR",
+    "title": "code-proof: Meta가 공개한, 코딩 에이전트가 Lean 4로 버그를 찾고 C 코드의 정확성까지 증명하는 스킬",
+    "url": "https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "agent-skills",
+      "meta",
+      "security"
+    ],
+    "score": 0.61
+  },
+  {
     "date": "2026-12-18",
     "source": "PyTorch KR",
     "title": "OpenAI, 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT Skydive 출시 (Pro, Business 요금제 한정)",
@@ -795,33 +823,5 @@
       "agent-skills"
     ],
     "score": 0.6
-  },
-  {
-    "date": "2026-11-18",
-    "source": "PyTorch KR",
-    "title": "Qwen, 새로운 구조로 이전보다 토큰과 API 가격을 줄인 2.4T 규모 플래그십 모델 Qwen4-Max 출시 (소형 모델은 가중치 공개 예정)",
-    "url": "https://discuss.pytorch.kr/t/qwen-api-2-4t-qwen4-max/12557",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "benchmark",
-      "product-launch"
-    ],
-    "score": 0.62
-  },
-  {
-    "date": "2026-11-18",
-    "source": "PyTorch KR",
-    "title": "GPT-6.2 Astra 및 Sol 프롬프팅 가이드: 대화 이력을 고치면 추론이 버려지는 API 변경과 대응법",
-    "url": "https://discuss.pytorch.kr/t/gpt-6-2-astra-sol-api/12563",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "openai",
-      "codex"
-    ],
-    "score": 0.57
   }
 ]
