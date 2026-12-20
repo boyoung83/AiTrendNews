@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-20",
+    "source": "PyTorch KR",
+    "title": "Anyone3D: 인물 사진 한 장을 기반으로 머리 전체를 표정 조절이 되는 Blender 3D 모델로 만드는 에이전트 스킬",
+    "url": "https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "codex",
+      "agent-skills",
+      "3d-reconstruction",
+      "blender"
+    ],
+    "score": 0.6
+  },
+  {
+    "date": "2026-12-20",
+    "source": "PyTorch KR",
+    "title": "Open Skydive: 말하는 도중에 클릭 대상을 찾고 별도 모델로 검토하는 오픈소스 데스크톱 에이전트 (≠ Opensky)",
+    "url": "https://discuss.pytorch.kr/t/open-skydive-opensky/12901",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "mcp",
+      "electron",
+      "decision-model",
+      "computer-use"
+    ],
+    "score": 0.48
+  },
+  {
     "date": "2026-12-19",
     "source": "PyTorch KR",
     "title": "unslop-anything: 모바일 앱과 웹에서 AI가 만든 티와 사용성 문제를 찾아 고치는 코딩 에이전트 스킬",
@@ -795,33 +823,5 @@
       "oauth"
     ],
     "score": 0.52
-  },
-  {
-    "date": "2026-11-19",
-    "source": "PyTorch KR",
-    "title": "코딩 에이전트 Devin이 만든 사내 도구를 클라우드 머신에서 바로 실행하고 운영하는 Devin Apps 출시",
-    "url": "https://discuss.pytorch.kr/t/devin-devin-apps/12555",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "ai-agent",
-      "coding-agent",
-      "product-launch",
-      "devin"
-    ],
-    "score": 0.64
-  },
-  {
-    "date": "2026-11-19",
-    "source": "PyTorch KR",
-    "title": "ECC: 계획, 테스트, 리뷰, 기억 절차를 Claude Code와 Codex 등 코딩 에이전트에 설치하는 도구 (이전 Everything Claude Code)",
-    "url": "https://discuss.pytorch.kr/t/ecc-claude-code-codex-everything-claude-code/12585",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "codex",
-      "agent-skills"
-    ],
-    "score": 0.6
   }
 ]
