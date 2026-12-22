@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-22",
+    "source": "PyTorch KR",
+    "title": "How Agents Work – 오픈소스 AI 에이전트 34개의 설계 사례를 정리한 가이드와 스킬",
+    "url": "https://discuss.pytorch.kr/t/how-agents-work-ai-34/12933",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "opensource",
+      "ai-agent"
+    ],
+    "score": 0.61
+  },
+  {
+    "date": "2026-12-22",
+    "source": "PyTorch KR",
+    "title": "Anthropic, Claude Code 모범 사례 가이드 공개: 프롬프트 대신 거부 규칙, 샌드박스, Stop 훅으로 강제",
+    "url": "https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "claude-code",
+      "agent",
+      "coding-agent",
+      "anthropic"
+    ],
+    "score": 0.56
+  },
+  {
     "date": "2026-12-21",
     "source": "PyTorch KR",
     "title": "AnyDive: JD가 공개한, 실행 중에도 음성으로 고칠 수 있는 데스크톱 및 로봇 조작 에이전트 프레임워크",
@@ -800,28 +826,5 @@
       "full-duplex"
     ],
     "score": 0.44
-  },
-  {
-    "date": "2026-11-21",
-    "source": "PyTorch KR",
-    "title": "[도구 공개] 에이전트가 쓴 보고서의 숫자마다 영수증을 붙이는 스킬, receipts",
-    "url": "https://discuss.pytorch.kr/t/receipts/12592",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [],
-    "score": 0.48
-  },
-  {
-    "date": "2026-11-21",
-    "source": "PyTorch KR",
-    "title": "Phai-A1: Qwen3.6-35B-A3B를 화웨이 Ascend 칩에서 사후 학습한 1M 컨텍스트의 코딩 에이전트용 공개 모델",
-    "url": "https://discuss.pytorch.kr/t/phai-a1-qwen3-6-35b-a3b-ascend-1m/12587",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "coding-agent",
-      "open-weights",
-      "moe"
-    ],
-    "score": 0.46
   }
 ]
