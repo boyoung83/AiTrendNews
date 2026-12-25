@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-25",
+    "source": "PyTorch KR",
+    "title": "Hugging Face, 이전보다 최대 50배 빠른 토크나이저 라이브러리 tokenizers v1.0.0 공개",
+    "url": "https://discuss.pytorch.kr/t/hugging-face-50-tokenizers-v1-0-0/12914",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "benchmark",
+      "rust",
+      "huggingface",
+      "release"
+    ],
+    "score": 0.62
+  },
+  {
+    "date": "2026-12-25",
+    "source": "PyTorch KR",
+    "title": "맥북에서도 돌아가는 4B 디퓨전 LLM, 학습부터 서빙까지 (trida-stack)",
+    "url": "https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "파이토치",
+      "opensource",
+      "ai-agent"
+    ],
+    "score": 0.62
+  },
+  {
     "date": "2026-12-24",
     "source": "PyTorch KR",
     "title": "에이전틱 코딩이 수동 코딩보다 더 피로한 이유: 인지 연구로 설명한 Google 엔지니어의 가설과 작업 습관에 대한 가설 제안",
@@ -798,33 +826,5 @@
       "benchmark"
     ],
     "score": 0.44
-  },
-  {
-    "date": "2026-11-24",
-    "source": "PyTorch KR",
-    "title": "Thinking Machines Lab, 32GB Mac에서 돌아가는 루프 트랜스포머 Inkling 2 Mini 공개",
-    "url": "https://discuss.pytorch.kr/t/thinking-machines-lab-32gb-mac-inkling-2-mini/12612",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "local-llm",
-      "open-weights",
-      "moe",
-      "release"
-    ],
-    "score": 0.64
-  },
-  {
-    "date": "2026-11-24",
-    "source": "PyTorch KR",
-    "title": "하네스 기반, RL로 학습한 Qwen3.8-27B LoRA 어댑터 공개: 정확도는 상승하면서 도구 호출 횟수는 감소",
-    "url": "https://discuss.pytorch.kr/t/rl-qwen3-8-27b-lora/12610",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "coding-agent",
-      "reinforcement-learning",
-      "qwen",
-      "hugging-face"
-    ],
-    "score": 0.58
   }
 ]
