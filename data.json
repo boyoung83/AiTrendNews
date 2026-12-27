@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-27",
+    "source": "PyTorch KR",
+    "title": "ilogs: Voyage AI가 공개한, 소형 LLM으로 에이전트 로그를 12.7배 압축하는 무손실 압축 도구 (단, GPU 권장)",
+    "url": "https://discuss.pytorch.kr/t/ilogs-voyage-ai-llm-12-7-gpu/12921",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "agent",
+      "opensource",
+      "inference"
+    ],
+    "score": 0.65
+  },
+  {
+    "date": "2026-12-27",
+    "source": "PyTorch KR",
+    "title": "Anthropic, 가격은 그대로인 Claude Opus 5.6과 Sonnet 5.6 출시 및 헌법 v2 공개 (단, Opus는 사전 학습 연구 차단)",
+    "url": "https://discuss.pytorch.kr/t/anthropic-claude-opus-5-6-sonnet-5-6-v2-opus/12934",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "anthropic",
+      "benchmark",
+      "claude"
+    ],
+    "score": 0.57
+  },
+  {
     "date": "2026-12-26",
     "source": "PyTorch KR",
     "title": "CodeQL: GitHub가 공개한, 코드를 데이터베이스로 바꿔 보안 취약점을 찾는 쿼리 모음",
@@ -798,33 +826,5 @@
       "quantization"
     ],
     "score": 0.47
-  },
-  {
-    "date": "2026-11-26",
-    "source": "PyTorch KR",
-    "title": "Hugging Face가 공개한 에이전트 평가를 위한 구축 가이드",
-    "url": "https://discuss.pytorch.kr/t/hugging-face/12636",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "agent",
-      "benchmark",
-      "hugging-face",
-      "guide"
-    ],
-    "score": 0.71
-  },
-  {
-    "date": "2026-11-26",
-    "source": "PyTorch KR",
-    "title": "vLLM-GR 공개: 생성형 추천 모델의 넓은 빔 서치를 요청 하나로 처리하는 vLLM 확장 소개",
-    "url": "https://discuss.pytorch.kr/t/vllm-gr-vllm/12648",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "opensource",
-      "vllm",
-      "inference",
-      "recommendation"
-    ],
-    "score": 0.49
   }
 ]
