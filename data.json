@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-28",
+    "source": "PyTorch KR",
+    "title": "Claude Opus 5.6 및 Sonnet 5.6 프롬프팅 가이드: 기존 프롬프트를 유지하고 증상별로 지시를 추가하는 방법",
+    "url": "https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "agent",
+      "anthropic",
+      "claude"
+    ],
+    "score": 0.7
+  },
+  {
+    "date": "2026-12-28",
+    "source": "PyTorch KR",
+    "title": "awesome-free-ai: 무료 LLM API, GPU, 코딩 에이전트의 조건과 한도를 근거 링크와 함께 정리한 목록",
+    "url": "https://discuss.pytorch.kr/t/awesome-free-ai-llm-api-gpu/12910",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "local-llm",
+      "awesome-list",
+      "free-tier"
+    ],
+    "score": 0.68
+  },
+  {
     "date": "2026-12-27",
     "source": "PyTorch KR",
     "title": "ilogs: Voyage AI가 공개한, 소형 LLM으로 에이전트 로그를 12.7배 압축하는 무손실 압축 도구 (단, GPU 권장)",
@@ -798,33 +826,5 @@
       "rust"
     ],
     "score": 0.62
-  },
-  {
-    "date": "2026-11-27",
-    "source": "PyTorch KR",
-    "title": "fast-anything: 앱 전체 대신 느린 함수만 코딩 에이전트로 Rust로 다시 직성하고 검증하는 도구",
-    "url": "https://discuss.pytorch.kr/t/fast-anything-rust/12655",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "mcp",
-      "rust"
-    ],
-    "score": 0.63
-  },
-  {
-    "date": "2026-11-27",
-    "source": "PyTorch KR",
-    "title": "PrismML, FP16 에이전트 코딩 점수의 90%까지 끌어올린 5.93GB 규모의 삼진 모델 Ternary Bonsai 2.5 27B 공개",
-    "url": "https://discuss.pytorch.kr/t/prismml-fp16-90-5-93gb-ternary-bonsai-2-5-27b/12653",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "agent",
-      "on-device",
-      "quantization"
-    ],
-    "score": 0.47
   }
 ]
