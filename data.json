@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-29",
+    "source": "PyTorch KR",
+    "title": "[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개",
+    "url": "https://discuss.pytorch.kr/t/llm-rag-5-163/13001",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "pytorch",
+      "tutorial",
+      "machine-learning",
+      "deep-learning"
+    ],
+    "score": 0.7
+  },
+  {
+    "date": "2026-12-29",
+    "source": "PyTorch KR",
+    "title": "PyTorch 개발자 셜록 황 인터뷰: AI 에이전트가 밤새 만든 코드를 검증하는 방법과 사람의 역할 [영문 인터뷰 / 한국어 자막 / 23분]",
+    "url": "https://discuss.pytorch.kr/t/pytorch-ai-23/13049",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "coding-agent",
+      "pytorch",
+      "youtube",
+      "interview"
+    ],
+    "score": 0.68
+  },
+  {
     "date": "2026-12-28",
     "source": "PyTorch KR",
     "title": "Claude Opus 5.6 및 Sonnet 5.6 프롬프팅 가이드: 기존 프롬프트를 유지하고 증상별로 지시를 추가하는 방법",
@@ -798,33 +826,5 @@
       "moe"
     ],
     "score": 0.44
-  },
-  {
-    "date": "2026-11-28",
-    "source": "PyTorch KR",
-    "title": "Inkworks: 기계의 작동 주기를 한 단계씩 멈춰 보는 3D 도면 페이지를 만드는 에이전트 스킬",
-    "url": "https://discuss.pytorch.kr/t/inkworks-3d/12676",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "claude-code",
-      "agent-skills",
-      "3d",
-      "education"
-    ],
-    "score": 0.71
-  },
-  {
-    "date": "2026-11-28",
-    "source": "PyTorch KR",
-    "title": "shrink-anything: 내 테스트가 통과할 때만 죽은 코드와 안 쓰는 의존성을 지우는 정리 도구",
-    "url": "https://discuss.pytorch.kr/t/shrink-anything/12675",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "mcp",
-      "rust"
-    ],
-    "score": 0.62
   }
 ]
