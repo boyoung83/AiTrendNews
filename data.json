@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-30",
+    "source": "PyTorch KR",
+    "title": "RSI-Galaxy: KlingAI Research가 공개한, 과제별 하네스를 진화시켜 모델에 내재화하는 방법에 대한 연구",
+    "url": "https://discuss.pytorch.kr/t/rsi-galaxy-klingai-research/13048",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "llm",
+      "paper",
+      "agent",
+      "mcp"
+    ],
+    "score": 0.7
+  },
+  {
+    "date": "2026-12-30",
+    "source": "PyTorch KR",
+    "title": "래블업이 공개한, microVM 격리와 캐시 분리 관점에서 바라본 에이전틱 AI 보안 아키텍처 리포트 [국문/PDF/35p]",
+    "url": "https://discuss.pytorch.kr/t/microvm-ai-pdf-35p/13050",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "ai-agent",
+      "report",
+      "security",
+      "kv-cache"
+    ],
+    "score": 0.68
+  },
+  {
     "date": "2026-12-29",
     "source": "PyTorch KR",
     "title": "[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개",
@@ -798,33 +826,5 @@
     "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
     "tags": [],
     "score": 0.4
-  },
-  {
-    "date": "2026-11-29",
-    "source": "PyTorch KR",
-    "title": "Nari Labs, 에이전트 세션으로 보정한 3비트 이하 양자화 NariQ 공개: Qwen3.8-27B를 10GB로 (feat. llama.cpp)",
-    "url": "https://discuss.pytorch.kr/t/nari-labs-3-nariq-qwen3-8-27b-10gb-feat-llama-cpp/12652",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "coding-agent",
-      "local-llm",
-      "qwen",
-      "quantization"
-    ],
-    "score": 0.6
-  },
-  {
-    "date": "2026-11-29",
-    "source": "PyTorch KR",
-    "title": "Z.ai, 750B 모델의 가운데 28개 층을 두 번 돌리는 루프 트랜스포머 GLM-5.4 출시 (Coding Plan 사용자에게 먼저 제공)",
-    "url": "https://discuss.pytorch.kr/t/z-ai-750b-28-glm-5-4-coding-plan/12632",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "coding-agent",
-      "product-launch",
-      "moe"
-    ],
-    "score": 0.44
   }
 ]
