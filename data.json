@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-01",
+    "source": "PyTorch KR",
+    "title": "Chronos-3: Amazon이 공개한, 휴일이나 배포 계획 같은 자연어 메모를 예측에 반영하는 시계열 파운데이션 모델",
+    "url": "https://discuss.pytorch.kr/t/chronos-3-amazon/12920",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "opensource",
+      "hugging-face",
+      "foundation-model",
+      "time-series"
+    ],
+    "score": 0.5
+  },
+  {
+    "date": "2027-01-01",
+    "source": "PyTorch KR",
+    "title": "Anthropic, AI가 AI 연구를 바꾸는 방식에 대한 사내 측정 결과 공개: AI R&D 51%에서 AI가 대부분 수행 (단, 사람이 감독)",
+    "url": "https://discuss.pytorch.kr/t/anthropic-ai-ai-ai-r-d-51-ai/13019",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "agent",
+      "anthropic",
+      "claude",
+      "ai-safety"
+    ],
+    "score": 0.5
+  },
+  {
     "date": "2026-12-31",
     "source": "PyTorch KR",
     "title": "Knowledge Compiler: 문서와 대화를 마크다운 지식 저장소로 정리해 코딩 에이전트의 기억으로 쓰는 도구",
@@ -803,33 +831,5 @@
       "open-weights"
     ],
     "score": 0.44
-  },
-  {
-    "date": "2026-12-02",
-    "source": "PyTorch KR",
-    "title": "Granite Docling V2: 페이지 한 장을 표, 수식, 읽기 순서까지 한 번에 구조화하는 문서 변환 모델 (500M / 2B)",
-    "url": "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "opensource",
-      "hugging-face",
-      "ocr",
-      "vlm"
-    ],
-    "score": 0.49
-  },
-  {
-    "date": "2026-12-02",
-    "source": "PyTorch KR",
-    "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
-    "url": "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "paper",
-      "ai-ml-papers-of-the-week",
-      "recursive-self-improvement",
-      "beyond-moral-performance"
-    ],
-    "score": 0.47
   }
 ]
