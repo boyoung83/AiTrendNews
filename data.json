@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-02",
+    "source": "PyTorch KR",
+    "title": "The Local AI Lab: 스탠퍼드 학생 연구실이 공개한, 로컬 AI 에이전트 강의와 하네스 비교 연구",
+    "url": "https://discuss.pytorch.kr/t/the-local-ai-lab-ai/13044",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "ai-agent",
+      "rag",
+      "local-llm",
+      "ollama"
+    ],
+    "score": 0.52
+  },
+  {
+    "date": "2027-01-02",
+    "source": "PyTorch KR",
+    "title": "kagent: AI 에이전트를 Kubernetes 리소스로 정의하고 샌드박스에서 실행하는 프레임워크",
+    "url": "https://discuss.pytorch.kr/t/kagent-ai-kubernetes/13081",
+    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
+    "tags": [
+      "ai-agent",
+      "mcp",
+      "sandbox",
+      "a2a"
+    ],
+    "score": 0.51
+  },
+  {
     "date": "2027-01-01",
     "source": "PyTorch KR",
     "title": "Chronos-3: Amazon이 공개한, 휴일이나 배포 계획 같은 자연어 메모를 예측에 반영하는 시계열 파운데이션 모델",
@@ -803,33 +831,5 @@
     "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
     "tags": [],
     "score": 0.47
-  },
-  {
-    "date": "2026-12-03",
-    "source": "PyTorch KR",
-    "title": "Hugging Face 2026 가을 오픈소스 현황 보고서: 오픈 모델과 프런티어 모델 간의 격차는 몇 달 가량, 비용은 1/10",
-    "url": "https://discuss.pytorch.kr/t/hugging-face-2026-1-10/12697",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "opensource",
-      "benchmark",
-      "hugging-face"
-    ],
-    "score": 0.48
-  },
-  {
-    "date": "2026-12-03",
-    "source": "PyTorch KR",
-    "title": "Amazon, 1.1T 규모의 코딩 모델 Ergo 공개: 자체 평가는 오픈 모델 1위, 공개 벤치마크는 Kimi K3.1 Pro 보다 낮음",
-    "url": "https://discuss.pytorch.kr/t/amazon-1-1t-ergo-1-kimi-k3-1-pro/12713",
-    "summary": "(요약 없음 — data.json에서 직접 채워도 됨)",
-    "tags": [
-      "llm",
-      "coding-agent",
-      "benchmark",
-      "open-weights"
-    ],
-    "score": 0.44
   }
 ]
